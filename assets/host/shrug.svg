@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260" fill="none">
+  <ellipse cx="110" cy="245" rx="62" ry="10" fill="#000" fill-opacity="0.14"/>
+  <rect x="78" y="195" width="24" height="38" rx="10" fill="#2c3e50"/>
+  <rect x="118" y="195" width="24" height="38" rx="10" fill="#2c3e50"/>
+  <ellipse cx="87" cy="237" rx="18" ry="9" fill="#1a252f"/>
+  <ellipse cx="133" cy="237" rx="18" ry="9" fill="#1a252f"/>
+  <ellipse cx="110" cy="162" rx="56" ry="50" fill="#9bc2e6" stroke="#2c3e50" stroke-width="4"/>
+  <path d="M84 122 L110 142 L136 122" fill="#7aaad8" stroke="#2c3e50" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M98 134 L110 140 L98 146 Z M122 134 L110 140 L122 146 Z" fill="#e63946" stroke="#2c3e50" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="110" cy="140" r="4" fill="#c1121f" stroke="#2c3e50" stroke-width="2"/>
+  <!-- Shrugging arms -->
+  <path d="M58 146 C36 144 26 126 32 114" stroke="#9bc2e6" stroke-width="22" stroke-linecap="round"/>
+  <path d="M58 146 C36 144 26 126 32 114" stroke="#2c3e50" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <circle cx="32" cy="110" r="11" fill="#e8a782" stroke="#2c3e50" stroke-width="3.5"/>
+  <path d="M162 146 C184 144 194 126 188 114" stroke="#9bc2e6" stroke-width="22" stroke-linecap="round"/>
+  <path d="M162 146 C184 144 194 126 188 114" stroke="#2c3e50" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <circle cx="188" cy="110" r="11" fill="#e8a782" stroke="#2c3e50" stroke-width="3.5"/>
+  <!-- Head -->
+  <ellipse cx="64" cy="76" rx="9" ry="15" fill="#df9973" stroke="#2c3e50" stroke-width="3.5"/>
+  <ellipse cx="156" cy="76" rx="9" ry="15" fill="#df9973" stroke="#2c3e50" stroke-width="3.5"/>
+  <ellipse cx="110" cy="74" rx="46" ry="50" fill="#e8a782" stroke="#2c3e50" stroke-width="4"/>
+  <path d="M64 68 C62 46 72 34 84 36 C74 44 72 58 70 70 Z" fill="#8d99ae" stroke="#2c3e50" stroke-width="2.5"/>
+  <path d="M156 68 C158 46 148 34 136 36 C146 44 148 58 150 70 Z" fill="#8d99ae" stroke="#2c3e50" stroke-width="2.5"/>
+  <ellipse cx="102" cy="42" rx="14" ry="6" fill="#f3c1a2" opacity="0.65"/>
+  <!-- Asymmetric ironic eyebrows -->
+  <path d="M78 59 Q90 55 102 60" stroke="#3b322c" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M118 53 Q130 43 142 54" stroke="#3b322c" stroke-width="4.5" stroke-linecap="round"/>
+  <ellipse cx="90" cy="68" rx="8" ry="7" fill="#fff" stroke="#2c3e50" stroke-width="2.5"/>
+  <circle cx="91" cy="68" r="4.5" fill="#4a89aa"/>
+  <circle cx="91" cy="68" r="2" fill="#1d2d35"/>
+  <ellipse cx="130" cy="68" rx="8" ry="7" fill="#fff" stroke="#2c3e50" stroke-width="2.5"/>
+  <circle cx="129" cy="68" r="4.5" fill="#4a89aa"/>
+  <circle cx="129" cy="68" r="2" fill="#1d2d35"/>
+  <ellipse cx="78" cy="84" rx="9" ry="5.5" fill="#e07a5f" opacity="0.45"/>
+  <ellipse cx="142" cy="84" rx="9" ry="5.5" fill="#e07a5f" opacity="0.45"/>
+  <path d="M106 72 C102 84 102 88 110 89 C118 88 118 84 114 72" fill="#df9973" stroke="#2c3e50" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Cheeky sideways smirk -->
+  <path d="M88 99 Q110 105 134 94" stroke="#2c3e50" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
