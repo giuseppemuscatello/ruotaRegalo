@@ -29,7 +29,6 @@ const els = {
   winImg: document.getElementById('win-img'),
   winLabel: document.getElementById('win-label'),
   winSubtitle: document.getElementById('win-subtitle'),
-  respinBtn: document.getElementById('respin-btn'),
   winBackBtn: document.getElementById('win-back-btn'),
   hostCompanion: document.getElementById('host-companion'),
   hostBubble: document.getElementById('host-bubble'),
@@ -272,10 +271,6 @@ els.backBtn.addEventListener('click', resetToHome);
 els.winBackBtn.addEventListener('click', resetToHome);
 
 els.spinBtn.addEventListener('click', () => startRiggedSpin(-1));
-els.respinBtn.addEventListener('click', () => {
-  els.winModal.hidden = true;
-  startRiggedSpin(-1);
-});
 
 els.prevBtn.addEventListener('click', () => nudgeCarousel(1));
 els.nextBtn.addEventListener('click', () => nudgeCarousel(-1));
