@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Ruota dei Regali</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+    <div class="bg-lights" aria-hidden="true"></div>
+
+    <main class="stage">
+      <!-- Screen 1: Name Entry -->
+      <section id="name-screen" class="panel card-entrance">
+        <div class="show-badge">🎁 Edizione Speciale</div>
+        <h1 class="main-title">La Ruota dei Regali</h1>
+        <p class="subtitle">Inserisci il tuo nome per scoprire se c'è un premio che ti aspetta!</p>
+
+        <form id="name-form" class="name-form" novalidate>
+          <label for="name-input" class="sr-only">Il tuo nome</label>
+          <input
+            id="name-input"
+            type="text"
+            placeholder="Scrivi qui il tuo nome..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit" class="btn btn-primary">Scopri la tua ruota!</button>
+        </form>
+      </section>
+
+      <!-- Screen 2: Rejected -->
+      <section id="rejected-screen" class="panel card-entrance" hidden>
+        <div class="oops-emoji" aria-hidden="true">🙈</div>
+        <h2 class="rejected-heading">Peccato!</h2>
+        <p id="rejection-text" class="rejection-text"></p>
+        <button id="retry-btn" type="button" class="btn btn-secondary">Ritenta</button>
+      </section>
+
+      <!-- Screen 3: Wheel / Carousel -->
+      <section id="wheel-screen" class="wheel-panel card-entrance" hidden>
+        <header class="wheel-header">
+          <span class="player-pill" id="player-pill"></span>
+          <h1 id="wheel-title" class="wheel-title"></h1>
+          <p class="wheel-hint">
+            Sfoglia piano per vedere i premi, oppure <strong>trascina veloce</strong> o premi il pulsante!
+          </p>
+        </header>
+
+        <div class="carousel-shell">
+          <div class="pointer pointer-top" aria-hidden="true">▼</div>
+          <div id="carousel-viewport" class="carousel-viewport" role="region" aria-label="Ruota dei premi">
+            <div id="carousel-track" class="carousel-track"></div>
+          </div>
+          <div class="pointer pointer-bottom" aria-hidden="true">▲</div>
+        </div>
+
+        <div class="controls-row">
+          <button id="prev-btn" type="button" class="btn btn-icon" aria-label="Scorri indietro">◀</button>
+          <button id="spin-btn" type="button" class="btn btn-spin">GIRA LA RUOTA!</button>
+          <button id="next-btn" type="button" class="btn btn-icon" aria-label="Scorri avanti">▶</button>
+        </div>
+
+        <button id="back-btn" type="button" class="btn btn-ghost">Cambia nome</button>
+      </section>
+    </main>
+
+    <!-- Winner Overlay -->
+    <div id="win-modal" class="win-modal" role="dialog" aria-modal="true" aria-labelledby="win-label" hidden>
+      <div class="win-card">
+        <div class="win-ribbon">🎉 ABBIAMO UN VINCITORE! 🎉</div>
+        <div class="win-photo-wrap">
+          <img id="win-img" src="" alt="" />
+        </div>
+        <h2 id="win-label" class="win-label"></h2>
+        <p id="win-subtitle" class="win-subtitle"></p>
+        <div class="win-actions">
+          <button id="respin-btn" type="button" class="btn btn-primary">Rigira la ruota!</button>
+          <button id="win-back-btn" type="button" class="btn btn-ghost">Cambia nome</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cartoon Host Companion -->
+    <aside id="host-companion" class="host-companion pos-bottom-left" aria-live="polite">
+      <div id="host-bubble" class="host-bubble">
+        Ehilà! Scrivi il tuo nome qui sotto e vediamo se oggi sei fortunata!
+      </div>
+      <button id="host-avatar-btn" class="host-avatar-btn" type="button" aria-label="Presentatore del gioco">
+        <img id="host-img" src="assets/host/welcome.svg" alt="Il presentatore della ruota" />
+      </button>
+    </aside>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
