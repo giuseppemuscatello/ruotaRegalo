@@ -59,10 +59,10 @@ const state = {
 };
 
 function getItemMetrics() {
-  const isMobile = window.innerWidth <= 768;
-  return isMobile
-    ? { cardWidth: 170, itemWidth: 186 }
-    : { cardWidth: 204, itemWidth: 224 };
+  const vertical = window.innerWidth <= 768;
+  return vertical
+    ? { vertical: true, cardWidth: 210, cardHeight: 170, itemWidth: 184 }
+    : { vertical: false, cardWidth: 204, cardHeight: 232, itemWidth: 224 };
 }
 
 function pickLine(key) {
@@ -103,7 +103,7 @@ function renderCarousel() {
   const { items, offset } = state;
   if (!items.length) return;
 
-  const { cardWidth, itemWidth } = getItemMetrics();
+  const { vertical, cardWidth, cardHeight, itemWidth } = getItemMetrics();
   const centerVirtualIdx = Math.round(-offset / itemWidth);
   const visibleRadius = 4;
 
@@ -111,14 +111,16 @@ function renderCarousel() {
 
   for (let v = centerVirtualIdx - visibleRadius; v <= centerVirtualIdx + visibleRadius; v += 1) {
     const item = items[wrapIndex(v, items.length)];
-    const x = v * itemWidth + offset;
-    const dist = Math.abs(x);
+    const pos = v * itemWidth + offset;
+    const dist = Math.abs(pos);
     const scale = Math.max(0.84, 1.05 - (dist / itemWidth) * 0.11);
     const opacity = Math.max(0.45, 1 - (dist / (itemWidth * 3.8)) * 0.55);
 
     const card = document.createElement('div');
     card.className = `prize-card${dist < itemWidth * 0.4 ? ' is-center' : ''}`;
-    card.style.transform = `translateX(${x - cardWidth / 2}px) scale(${scale.toFixed(3)})`;
+    card.style.transform = vertical
+      ? `translate(-50%, ${pos - cardHeight / 2}px) scale(${scale.toFixed(3)})`
+      : `translate(${pos - cardWidth / 2}px, -50%) scale(${scale.toFixed(3)})`;
     card.style.opacity = opacity.toFixed(3);
     card.style.zIndex = String(Math.round(100 - dist / 10));
 
@@ -285,14 +287,19 @@ els.hostAvatarBtn.addEventListener('click', () => {
 });
 
 // Pointer drag: slow drag browses, fast flick launches the rigged spin
+function getPointerAxisCoord(e) {
+  return getItemMetrics().vertical ? e.clientY : e.clientX;
+}
+
 els.carouselViewport.addEventListener('pointerdown', (e) => {
   if (state.isSpinning) return;
   cancelAnimationFrame(state.animId);
+  const coord = getPointerAxisCoord(e);
   state.drag.active = true;
   state.drag.pointerId = e.pointerId;
-  state.drag.startX = e.clientX;
+  state.drag.startX = coord;
   state.drag.startOffset = state.offset;
-  state.drag.lastX = e.clientX;
+  state.drag.lastX = coord;
   state.drag.lastTime = performance.now();
   state.drag.velocity = 0;
   els.carouselViewport.classList.add('dragging');
@@ -303,13 +310,14 @@ els.carouselViewport.addEventListener('pointermove', (e) => {
   if (!state.drag.active || e.pointerId !== state.drag.pointerId) return;
   const now = performance.now();
   const dt = Math.max(8, now - state.drag.lastTime);
-  const dx = e.clientX - state.drag.lastX;
+  const coord = getPointerAxisCoord(e);
+  const delta = coord - state.drag.lastX;
 
-  state.drag.velocity = (dx / dt) * 1000;
-  state.drag.lastX = e.clientX;
+  state.drag.velocity = (delta / dt) * 1000;
+  state.drag.lastX = coord;
   state.drag.lastTime = now;
 
-  state.offset = state.drag.startOffset + (e.clientX - state.drag.startX);
+  state.offset = state.drag.startOffset + (coord - state.drag.startX);
   renderCarousel();
 });
 

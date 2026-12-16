@@ -304,7 +304,7 @@ body {
   overflow: hidden;
   cursor: grab;
   user-select: none;
-  touch-action: pan-y;
+  touch-action: none;
 }
 
 .carousel-viewport.dragging {
@@ -319,7 +319,7 @@ body {
 
 .prize-card {
   position: absolute;
-  top: 14px;
+  top: 50%;
   left: 50%;
   width: 204px;
   height: 232px;
@@ -560,28 +560,118 @@ body {
 @media (max-width: 768px) {
   .stage {
     align-items: flex-start;
-    padding: 18px 12px 150px;
+    padding: 12px 12px 118px;
   }
 
   .panel {
-    padding: 26px 18px;
+    padding: 24px 18px;
+    margin-top: 16px;
   }
 
   .wheel-panel {
-    padding: 20px 12px 18px;
+    padding: 16px 12px 14px;
+    border-radius: 22px;
+  }
+
+  .wheel-header {
+    margin-bottom: 10px;
+  }
+
+  .player-pill {
+    font-size: 0.8rem;
+    padding: 4px 12px;
+    margin-bottom: 6px;
+  }
+
+  .wheel-title {
+    font-size: 1.55rem;
+    margin-bottom: 4px;
+  }
+
+  .wheel-hint {
+    font-size: 0.84rem;
+    line-height: 1.35;
+  }
+
+  .carousel-shell {
+    margin: 12px 0 14px;
+    padding: 10px 24px;
+    border-radius: 18px;
+  }
+
+  .pointer-top {
+    top: 50%;
+    left: 6px;
+    transform: translateY(-50%) rotate(-90deg);
+    font-size: 1.35rem;
+  }
+
+  .pointer-bottom {
+    top: 50%;
+    right: 6px;
+    bottom: auto;
+    left: auto;
+    transform: translateY(-50%) rotate(-90deg);
+    font-size: 1.35rem;
   }
 
   .carousel-viewport {
-    height: 226px;
+    height: clamp(270px, 42vh, 360px);
   }
 
   .prize-card {
-    width: 170px;
-    height: 198px;
+    width: 210px;
+    height: 170px;
+    border-radius: 16px;
   }
 
   .prize-card img {
-    height: 146px;
+    height: 128px;
+  }
+
+  .prize-card-label {
+    font-size: 0.88rem;
+    padding: 4px 8px;
+  }
+
+  .controls-row {
+    gap: 10px;
+  }
+
+  .btn-icon {
+    width: 44px;
+    height: 44px;
+    transform: rotate(90deg);
+  }
+
+  .btn-icon:active {
+    transform: rotate(90deg) scale(0.95);
+  }
+
+  .btn-spin {
+    padding: 13px 22px;
+    font-size: 1.05rem;
+  }
+
+  .btn-ghost {
+    margin-top: 8px;
+    padding: 6px 12px;
+    font-size: 0.88rem;
+  }
+
+  .win-card {
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 20px 16px;
+  }
+
+  .win-photo-wrap {
+    width: 170px;
+    height: 170px;
+  }
+
+  .win-label {
+    font-size: 1.55rem;
   }
 
   .host-companion,
@@ -590,12 +680,13 @@ body {
   .host-companion.pos-top-right,
   .host-companion.pos-top-left {
     top: auto;
-    bottom: 8px;
-    left: 10px;
-    right: 10px;
+    bottom: 6px;
+    left: 8px;
+    right: 8px;
     max-width: none;
-    justify-content: center;
+    justify-content: space-between;
     align-items: flex-end;
+    gap: 8px;
   }
 
   .host-companion.pos-bottom-right,
@@ -604,13 +695,14 @@ body {
   }
 
   .host-avatar-btn {
-    width: 78px;
+    width: 66px;
   }
 
   .host-bubble {
-    margin-bottom: 14px;
-    font-size: 0.84rem;
-    padding: 9px 12px;
-    max-width: 240px;
+    margin-bottom: 10px;
+    font-size: 0.8rem;
+    padding: 8px 11px;
+    max-width: calc(100% - 82px);
+    border-radius: 14px;
   }
 }
