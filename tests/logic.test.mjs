@@ -26,11 +26,11 @@ test('resolveParticipant recognizes Simona regardless of case and whitespace', (
   assert.equal(res1.status, 'simona');
   assert.equal(res1.normalizedName, 'simona');
   assert.equal(res1.title, 'Vinci ...');
-  assert.equal(res1.targetId, 'soldi');
+  assert.equal(res1.targetId, 'euro_1000');
 
   const res2 = resolveParticipant('  SIMONA ');
   assert.equal(res2.status, 'simona');
-  assert.equal(res2.targetId, 'soldi');
+  assert.equal(res2.targetId, 'euro_1000');
 });
 
 test('resolveParticipant rejects other names and empty input with exact message', () => {

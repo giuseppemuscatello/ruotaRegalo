@@ -10,7 +10,7 @@ const PARTICIPANTS = {
   simona: {
     status: 'simona',
     title: 'Vinci ...',
-    targetId: 'soldi',
+    targetId: 'euro_1000',
   },
 };
 
