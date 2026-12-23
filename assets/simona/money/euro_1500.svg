@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs><radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#4a2a8a"/><stop offset="1" stop-color="#1a0b3a"/></radialGradient></defs>
+<rect width="400" height="400" fill="url(#bg)"/>
+<g transform="translate(0,96)">
+
+<rect x="26" y="0" width="340" height="180" rx="14" fill="#b8860b" stroke="#ffffffcc" stroke-width="4"/>
+<rect x="42" y="16" width="308" height="148" rx="8" fill="none" stroke="#ffffff88" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="110" cy="90" r="46" fill="#ffffff55"/>
+<text x="110" y="110" text-anchor="middle" font-size="56" fill="#ffffff" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-weight="900">€</text>
+<text x="270" y="128" text-anchor="middle" font-size="64" fill="#ffffff" stroke="#00000033" stroke-width="2" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-weight="900">1.500</text>
+<text x="270" y="160" text-anchor="middle" font-size="20" fill="#ffffffdd" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-weight="900">EURO</text>
+</g><g transform="translate(0,86)">
+
+<rect x="26" y="0" width="340" height="180" rx="14" fill="#b8860b" stroke="#ffffffcc" stroke-width="4"/>
+<rect x="42" y="16" width="308" height="148" rx="8" fill="none" stroke="#ffffff88" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="110" cy="90" r="46" fill="#ffffff55"/>
+<text x="110" y="110" text-anchor="middle" font-size="56" fill="#ffffff" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-weight="900">€</text>
+<text x="270" y="128" text-anchor="middle" font-size="64" fill="#ffffff" stroke="#00000033" stroke-width="2" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-weight="900">1.500</text>
+<text x="270" y="160" text-anchor="middle" font-size="20" fill="#ffffffdd" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-weight="900">EURO</text>
+</g><g transform="translate(0,76)">
+
+<rect x="26" y="0" width="340" height="180" rx="14" fill="#b8860b" stroke="#ffffffcc" stroke-width="4"/>
+<rect x="42" y="16" width="308" height="148" rx="8" fill="none" stroke="#ffffff88" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="110" cy="90" r="46" fill="#ffffff55"/>
+<text x="110" y="110" text-anchor="middle" font-size="56" fill="#ffffff" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-weight="900">€</text>
+<text x="270" y="128" text-anchor="middle" font-size="64" fill="#ffffff" stroke="#00000033" stroke-width="2" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-weight="900">1.500</text>
+<text x="270" y="160" text-anchor="middle" font-size="20" fill="#ffffffdd" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-weight="900">EURO</text>
+</g><g transform="translate(0,66)">
+<rect x="34" y="8" width="340" height="180" rx="14" fill="#00000030"/>
+<rect x="26" y="0" width="340" height="180" rx="14" fill="#d4a017" stroke="#ffffffcc" stroke-width="4"/>
+<rect x="42" y="16" width="308" height="148" rx="8" fill="none" stroke="#ffffff88" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="110" cy="90" r="46" fill="#ffffff55"/>
+<text x="110" y="110" text-anchor="middle" font-size="56" fill="#ffffff" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-weight="900">€</text>
+<text x="270" y="128" text-anchor="middle" font-size="64" fill="#ffffff" stroke="#00000033" stroke-width="2" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-weight="900">1.500</text>
+<text x="270" y="160" text-anchor="middle" font-size="20" fill="#ffffffdd" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-weight="900">EURO</text>
+</g>
+</svg>
